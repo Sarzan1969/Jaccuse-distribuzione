@@ -31,11 +31,25 @@ I file caso si chiamano `<nome>-f<formato>-r<revisione>.caso`: per esempio un fi
 
 ## Primo avvio
 
-1. **Chiave API.** Per giocare serve una chiave API di Anthropic, a tuo carico. L'app ti guida a crearla dalla console di Anthropic e a incollarla: resta cifrata sul telefono. Non condividerla; se temi che qualcuno la usi, revocala dalla console e creane una nuova. Il costo di ogni sessione è mostrato dall'app.
+1. **Chiave API.** Incolla nell'app la tua chiave API di Anthropic (vedi la sezione seguente). Resta cifrata sul telefono.
 2. **Caso.** Salva sul telefono il file `.caso` che hai ricevuto, poi in **Libreria** usa **Importa caso** e selezionalo.
 3. Avvia una **Nuova partita** dal caso importato.
 
 L'app è pensata per essere usata anche solo con TalkBack.
+
+## Come creare la chiave API
+
+L'IA che fa da master gira sui modelli Claude di Anthropic: per giocare serve una chiave API personale, e il consumo è pagato dal tuo credito. Conviene farlo dal computer.
+
+1. **Account.** Apri la console di Anthropic, [platform.claude.com](https://platform.claude.com/), e registrati con la tua email.
+2. **Credito.** Nella console apri la sezione di fatturazione (Billing) e carica un credito iniziale; bastano pochi euro per provare.
+3. **Chiave.** Apri la pagina delle chiavi API, [platform.claude.com/settings/keys](https://platform.claude.com/settings/keys), clicca **Create key** e dai un nome alla chiave (per esempio "Jaccuse").
+4. **Copia.** La console mostra la chiave completa (inizia con `sk-ant-`) **una volta sola**: copiala subito. Se la perdi non si può rivedere: creane una nuova.
+5. **Nell'app.** Al primo avvio incolla la chiave nella schermata **Chiave API**, poi **Salva** e **Verifica**. Per portarla sul telefono usa un canale privato (per esempio un messaggio a te stesso), poi cancellalo.
+
+**Costi.** Ogni risposta del master costa qualche centesimo; all'uscita da una partita l'app mostra quanto hai speso nella sessione e in totale. Nella console puoi impostare un limite di spesa mensile.
+
+**Riservatezza.** La chiave dà accesso al tuo credito: non condividerla e non mandarla all'autore. Se temi che qualcuno la usi, revocala dalla console e creane una nuova.
 
 ## Segnalazioni
 
