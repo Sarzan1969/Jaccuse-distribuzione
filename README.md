@@ -7,7 +7,7 @@ Questo repository serve solo a distribuire l'app ai tester. Il codice sorgente n
 | Percorso | Cosa contiene |
 |---|---|
 | `Jaccuse.apk` | L'ultima versione dell'app Android |
-| `caso-demo-f0.8-r5.caso` | Il caso dimostrativo da giocare, per le app `0.8.x` |
+| `caso-demo-f0.8-r6.caso` | Il caso dimostrativo da giocare, per le app `0.8.x` |
 | `README.md` | Questo file: struttura del repository e installazione |
 | `PROGETTO.md` | Descrizione del progetto |
 | [Releases](../../releases) | Tutte le versioni, una per release, con le note di rilascio e l'APK allegato |
@@ -28,12 +28,12 @@ Requisiti: telefono Android 8.0 o successivo, connessione a Internet.
 
 L'app si numera `MAGGIORE.MINORE.PATCH`: `MAGGIORE.MINORE` è la versione del formato dei file caso che l'app sa leggere (app `0.8.x` ↔ formato `0.8`); `PATCH` cambia per le correzioni della sola app. I casi di formato diverso vengono rifiutati all'importazione.
 
-I file caso si chiamano `<nome>-f<formato>-r<revisione>.caso`: per esempio un file `...-f0.8-r5.caso` va con le app `0.8.x`.
+I file caso si chiamano `<nome>-f<formato>-r<revisione>.caso`: per esempio un file `...-f0.8-r6.caso` va con le app `0.8.x`.
 
 ## Primo avvio
 
 1. **Chiave API.** Incolla nell'app la tua chiave API di Anthropic (vedi la sezione seguente). Resta cifrata sul telefono.
-2. **Caso.** Dal telefono apri questa pagina, tocca `caso-demo-f0.8-r5.caso` e poi **Download**. Nell'app, in **Libreria**, usa **Importa caso** e seleziona il file scaricato.
+2. **Caso.** Dal telefono apri questa pagina, tocca `caso-demo-f0.8-r6.caso` e poi **Download**. Nell'app, in **Libreria**, usa **Importa caso** e seleziona il file scaricato.
 3. Avvia una **Nuova partita** dal caso importato.
 
 L'app è pensata per essere usata anche solo con TalkBack.
