@@ -23,6 +23,12 @@ Requisiti: telefono Android 8.0 o successivo, connessione a Internet.
 2. Apri il file scaricato. Android chiede di consentire l'installazione da origini sconosciute per l'app con cui l'hai aperto (browser o gestore file): consentila, poi conferma l'installazione. L'app non arriva dal Play Store, quindi l'avviso è normale.
 3. **Aggiornamenti:** installa la nuova versione sopra la precedente, le partite restano. Se Android segnala un conflitto di firma, disinstalla prima la versione vecchia (in quel caso le partite salvate si perdono).
 
+## Versioni
+
+L'app si numera `MAGGIORE.MINORE.PATCH`: `MAGGIORE.MINORE` è la versione del formato dei file caso che l'app sa leggere (app `0.8.x` ↔ formato `0.8`); `PATCH` cambia per le correzioni della sola app. I casi di formato diverso vengono rifiutati all'importazione.
+
+I file caso si chiamano `<nome>-f<formato>-r<revisione>.caso`: per esempio un file `...-f0.8-r5.caso` va con le app `0.8.x`.
+
 ## Primo avvio
 
 1. **Chiave API.** Per giocare serve una chiave API di Anthropic, a tuo carico. L'app ti guida a crearla dalla console di Anthropic e a incollarla: resta cifrata sul telefono. Non condividerla; se temi che qualcuno la usi, revocala dalla console e creane una nuova. Il costo di ogni sessione è mostrato dall'app.
