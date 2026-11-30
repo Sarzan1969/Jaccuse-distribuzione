@@ -7,13 +7,14 @@ Questo repository serve solo a distribuire l'app ai tester. Il codice sorgente n
 | Percorso | Cosa contiene |
 |---|---|
 | `Jaccuse.apk` | L'ultima versione dell'app Android |
+| `caso-demo-f0.8-r5.caso` | Il caso dimostrativo da giocare, per le app `0.8.x` |
 | `README.md` | Questo file: struttura del repository e installazione |
 | `PROGETTO.md` | Descrizione del progetto |
 | [Releases](../../releases) | Tutte le versioni, una per release, con le note di rilascio e l'APK allegato |
 
 In futuro nella radice ci sarà anche l'editor dei casi per Windows.
 
-I casi da giocare **non** sono in questo repository: ogni tester riceve il file `.caso` privatamente dall'autore.
+**Niente spoiler.** Il file caso contiene anche la soluzione: non aprirlo e non esplorarne il contenuto, importalo e basta. Per lo stesso motivo qui non c'è nessuna descrizione della trama.
 
 ## Installazione dell'app
 
@@ -32,7 +33,7 @@ I file caso si chiamano `<nome>-f<formato>-r<revisione>.caso`: per esempio un fi
 ## Primo avvio
 
 1. **Chiave API.** Incolla nell'app la tua chiave API di Anthropic (vedi la sezione seguente). Resta cifrata sul telefono.
-2. **Caso.** Salva sul telefono il file `.caso` che hai ricevuto, poi in **Libreria** usa **Importa caso** e selezionalo.
+2. **Caso.** Dal telefono apri questa pagina, tocca `caso-demo-f0.8-r5.caso` e poi **Download**. Nell'app, in **Libreria**, usa **Importa caso** e seleziona il file scaricato.
 3. Avvia una **Nuova partita** dal caso importato.
 
 L'app è pensata per essere usata anche solo con TalkBack.

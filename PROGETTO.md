@@ -18,7 +18,7 @@ L'app è progettata per essere giocata dall'inizio all'accusa finale anche senza
 
 - Un telefono Android con connessione a Internet.
 - Una chiave API di Anthropic personale: l'IA che fa da master gira sui modelli Claude. L'app registra i token consumati e mostra il costo di ogni sessione.
-- Un file caso, che l'autore manda privatamente.
+- Un file caso: nel repository c'è il caso dimostrativo.
 
 ## Limiti del POC
 
